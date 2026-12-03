@@ -42,3 +42,4 @@ jobs:
           tags: |
             ${{ env.IMAGE }}-frontend:${{ github.sha }}
             ${{ env.IMAGE }}-frontend:latest
+            
