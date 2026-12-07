@@ -1,4 +1,4 @@
-body { font-family: sans-serif; background: #111; color: #eee; text-align: center; }
+body { font-family: sans-serif; background: #e8e6e6; color: #e49898; text-align: center; }
 .valeur { font-size: 4rem; margin: 1rem; }
 button { font-size: 1.2rem; padding: .5rem 1rem; margin: .3rem; cursor: pointer; border: none; border-radius: 5px; background: #dca1a1; color: #da4848; }
 #erreur { color: #ff6b6b; }
